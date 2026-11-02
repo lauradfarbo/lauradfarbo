@@ -28,7 +28,7 @@ Working with founders and scaleups who need structure, momentum, and someone who
 
 - 🌍 Based in Amsterdam
 - 💼 [laurafarbo.com](https://laurafarbo.com)
-- 🔗 [linkedin.com/laurafarbo](https://linkedin.com/laurafarbo)
+- 🔗 [linkedin.com/laurafarbo](https://www.linkedin.com/in/laurafarbo/) 
 - ✉️ lauradfarbo@gmail.com
 
 If you're building something and need the operational backbone to scale it, let's talk.
